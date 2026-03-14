@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap');
+
+:root {
+    --amount: hsl(112, 100%, 50%);
+    --donator: hsl(112, 100%, 50%);
+    --text: #ffff00;
+}
+
+body{
+    background: transparent;
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+}
+
+.container {
+    max-width: 750px;
+    margin: 150px auto;
+    padding: 10px 30px;
+}
+
+.content{
+    text-align: center;
+}
+
+/* Foto */
+.media {
+    max-width: 300px;
+    margin: 10px auto;
+    display: block;
+    border-radius: 10px;
+}
+
+/* Text */
+.text {
+    font-size: 1.3rem;
+    font-weight: 550;
+    letter-spacing: 0.8px;
+    line-height: 120%;
+    overflow-wrap: break-word;
+    color: var(--text);
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+.amount {
+    color: var(--amount);
+}
+
+.donator {
+    color: var(--donator);
+}
+
+body{
+background: transparent;
+}
